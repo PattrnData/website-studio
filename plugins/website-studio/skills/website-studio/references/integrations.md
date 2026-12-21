@@ -1,5 +1,7 @@
 # Selective primary-reference map
 
+Read `references/design-additions.md` for Lottie motion craft, selected Taste image/brand/type guidance and Vercel UI review. Motion and Three.js remain opt-in, with explicit service/runtime readiness limits.
+
 Read only the module needed for the user's task. Source revisions are pinned in the bundled content-addressed manifest, not resolved from an unreviewed latest branch. No upstream is automatically installed or registered as a separate skill. A README subset is not a complete component, library or security audit.
 
 Paths below are relative to the selected snapshot directory listed by the plugin's `scripts/website_upstreams.py inspect`. Resolve that directory from the plugin root, not from the user's repository.

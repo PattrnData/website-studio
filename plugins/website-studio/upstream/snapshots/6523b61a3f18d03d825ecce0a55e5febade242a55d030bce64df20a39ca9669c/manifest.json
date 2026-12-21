@@ -1,0 +1,485 @@
+{
+  "schema": 3,
+  "sources": [
+    {
+      "files": [
+        {
+          "bytes": 12120,
+          "local": "DavidHDev--react-bits/README.md",
+          "path": "README.md",
+          "sha256": "bae3d1fb884e9058d9945ced238520a7d0e41a2b04c11f294e165842596d5ce4",
+          "url": "https://raw.githubusercontent.com/DavidHDev/react-bits/e12c22192ac7b4b452c5e2feb9b586d74765d696/README.md"
+        },
+        {
+          "bytes": 2060,
+          "local": "DavidHDev--react-bits/LICENSE.md",
+          "path": "LICENSE.md",
+          "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02",
+          "url": "https://raw.githubusercontent.com/DavidHDev/react-bits/e12c22192ac7b4b452c5e2feb9b586d74765d696/LICENSE.md"
+        }
+      ],
+      "repo": "DavidHDev/react-bits",
+      "revision": "e12c22192ac7b4b452c5e2feb9b586d74765d696"
+    },
+    {
+      "files": [
+        {
+          "bytes": 6199,
+          "local": "greensock--gsap/README.md",
+          "path": "README.md",
+          "sha256": "66a79667b0538b19634b5a000a9a3debe588c98d390424e73e5d4de847270828",
+          "url": "https://raw.githubusercontent.com/greensock/gsap/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/README.md"
+        },
+        {
+          "bytes": 2255,
+          "local": "greensock--gsap/package.json",
+          "path": "package.json",
+          "sha256": "4ca16b896affd09e270d4dcf5149a02f57def55e4747ce11f68c7723fd3dedaa",
+          "url": "https://raw.githubusercontent.com/greensock/gsap/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/package.json"
+        }
+      ],
+      "repo": "greensock/gsap",
+      "revision": "13e2b790546426a1a2e0e9b409f3f8dc6d6611f2"
+    },
+    {
+      "files": [
+        {
+          "bytes": 34587,
+          "local": "darkroomengineering--lenis/README.md",
+          "path": "README.md",
+          "sha256": "1fe6f31fda0d76593b1c732271c6e9b78c051ce5a6b094e1ebec04d234b75552",
+          "url": "https://raw.githubusercontent.com/darkroomengineering/lenis/e01eefb1f55cd08bc051521d74f5f8182b71ee9d/README.md"
+        },
+        {
+          "bytes": 1088,
+          "local": "darkroomengineering--lenis/LICENSE",
+          "path": "LICENSE",
+          "sha256": "7d1896b31f2eed9f286b05faca067c4e35b2f109ae7c4ed5105220e2d2820228",
+          "url": "https://raw.githubusercontent.com/darkroomengineering/lenis/e01eefb1f55cd08bc051521d74f5f8182b71ee9d/LICENSE"
+        },
+        {
+          "bytes": 3432,
+          "local": "darkroomengineering--lenis/packages/react/README.md",
+          "path": "packages/react/README.md",
+          "sha256": "bbd1d5580722a0995264b8d92913da5d1a544233fcce86795a980480ebce7725",
+          "url": "https://raw.githubusercontent.com/darkroomengineering/lenis/e01eefb1f55cd08bc051521d74f5f8182b71ee9d/packages/react/README.md"
+        }
+      ],
+      "repo": "darkroomengineering/lenis",
+      "revision": "e01eefb1f55cd08bc051521d74f5f8182b71ee9d"
+    },
+    {
+      "files": [
+        {
+          "bytes": 15892,
+          "local": "pbakaus--impeccable/README.md",
+          "path": "README.md",
+          "sha256": "f42abb6c9f674eb4bde7ee6e6bc6584a186987a87d0589420b5393b03eaf64e8",
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/02523aec3e4c4580102d996d1b6a71fbe062e03f/README.md"
+        },
+        {
+          "bytes": 10766,
+          "local": "pbakaus--impeccable/LICENSE",
+          "path": "LICENSE",
+          "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/02523aec3e4c4580102d996d1b6a71fbe062e03f/LICENSE"
+        },
+        {
+          "bytes": 11770,
+          "local": "pbakaus--impeccable/.hermes/skills/impeccable/SKILL.md",
+          "path": ".hermes/skills/impeccable/SKILL.md",
+          "sha256": "b19b0f43f74c31ece9980bc48c1c21e4866c2887c13a7cccef07c634cead9987",
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/02523aec3e4c4580102d996d1b6a71fbe062e03f/.hermes/skills/impeccable/SKILL.md"
+        }
+      ],
+      "repo": "pbakaus/impeccable",
+      "revision": "02523aec3e4c4580102d996d1b6a71fbe062e03f"
+    },
+    {
+      "files": [
+        {
+          "bytes": 73855,
+          "local": "leonxlnx--taste-skill/README.md",
+          "path": "README.md",
+          "sha256": "121b8c138384dff21d6cfb5879d0f3a7f8f4ddd92f716ef53dc1e8bf6a296fd1",
+          "url": "https://raw.githubusercontent.com/leonxlnx/taste-skill/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/README.md"
+        },
+        {
+          "bytes": 1065,
+          "local": "leonxlnx--taste-skill/LICENSE",
+          "path": "LICENSE",
+          "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+          "url": "https://raw.githubusercontent.com/leonxlnx/taste-skill/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/LICENSE"
+        },
+        {
+          "bytes": 5875,
+          "local": "leonxlnx--taste-skill/skills/taste-skill/SKILL.md",
+          "path": "skills/taste-skill/SKILL.md",
+          "sha256": "eb02bf1f1b24813f44bcf548d7036327dd0860379e2fc8699a2b1bbfb8c71e78",
+          "url": "https://raw.githubusercontent.com/leonxlnx/taste-skill/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/SKILL.md"
+        },
+        {
+          "bytes": 5420,
+          "local": "leonxlnx--taste-skill/skills/taste-skill/subskills/image-direction/SKILL.md",
+          "path": "skills/taste-skill/subskills/image-direction/SKILL.md",
+          "sha256": "5fc6c7ba4906228641f61ddb258af5e579aaa913603cf121a4f0cded8435b408",
+          "url": "https://raw.githubusercontent.com/leonxlnx/taste-skill/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/subskills/image-direction/SKILL.md"
+        },
+        {
+          "bytes": 3502,
+          "local": "leonxlnx--taste-skill/skills/taste-skill/subskills/brand-mark/SKILL.md",
+          "path": "skills/taste-skill/subskills/brand-mark/SKILL.md",
+          "sha256": "bcebe24bf2ce1e6900b28555383fc1815f99c2b7f62dd37b27e5f46eceb03406",
+          "url": "https://raw.githubusercontent.com/leonxlnx/taste-skill/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/subskills/brand-mark/SKILL.md"
+        },
+        {
+          "bytes": 1000,
+          "local": "leonxlnx--taste-skill/skills/taste-skill/subskills/type/SKILL.md",
+          "path": "skills/taste-skill/subskills/type/SKILL.md",
+          "sha256": "47d995924c685157ad046570830bbf7ee45107578d50f76934ecc63772f86317",
+          "url": "https://raw.githubusercontent.com/leonxlnx/taste-skill/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/subskills/type/SKILL.md"
+        },
+        {
+          "bytes": 6935,
+          "local": "leonxlnx--taste-skill/skills/taste-skill/references/type-elements.md",
+          "path": "skills/taste-skill/references/type-elements.md",
+          "sha256": "b0156775d846f1ee1e5127e39be0349b7aaa33a506516f82f4999e0c393d948f",
+          "url": "https://raw.githubusercontent.com/leonxlnx/taste-skill/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/references/type-elements.md"
+        }
+      ],
+      "repo": "leonxlnx/taste-skill",
+      "revision": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+    },
+    {
+      "files": [
+        {
+          "bytes": 4846,
+          "local": "emilkowalski--skills/README.md",
+          "path": "README.md",
+          "sha256": "66ad84c9c7b0788c0de803eb1ba44ba39de327c475e73781ddd620a040dca9a8",
+          "url": "https://raw.githubusercontent.com/emilkowalski/skills/a81dbca07f2217b7103e510c0f13f8d5b017afc9/README.md"
+        },
+        {
+          "bytes": 1070,
+          "local": "emilkowalski--skills/LICENSE",
+          "path": "LICENSE",
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "url": "https://raw.githubusercontent.com/emilkowalski/skills/a81dbca07f2217b7103e510c0f13f8d5b017afc9/LICENSE"
+        },
+        {
+          "bytes": 23036,
+          "local": "emilkowalski--skills/skills/apple-design/SKILL.md",
+          "path": "skills/apple-design/SKILL.md",
+          "sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+          "url": "https://raw.githubusercontent.com/emilkowalski/skills/a81dbca07f2217b7103e510c0f13f8d5b017afc9/skills/apple-design/SKILL.md"
+        }
+      ],
+      "repo": "emilkowalski/skills",
+      "revision": "a81dbca07f2217b7103e510c0f13f8d5b017afc9"
+    },
+    {
+      "files": [
+        {
+          "bytes": 4359,
+          "local": "LottieFiles--motion-design-skill/README.md",
+          "path": "README.md",
+          "sha256": "b46a6dc6f32c8babcbaa8fa94ce709b856368348c13c9279bdd3307c5ca1991a",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/README.md"
+        },
+        {
+          "bytes": 1068,
+          "local": "LottieFiles--motion-design-skill/LICENSE",
+          "path": "LICENSE",
+          "sha256": "9fc2e8685daa09e28d54b6afa8a38f168417c5735a3cd676c80c159785e93a80",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/LICENSE"
+        },
+        {
+          "bytes": 13478,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/SKILL.md",
+          "path": "skills/motion-design/SKILL.md",
+          "sha256": "c639050706d07e62501db06c90c644d24d4815d5c05908b64771e1bf775778d7",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/SKILL.md"
+        },
+        {
+          "bytes": 3035,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/director/choreography.md",
+          "path": "skills/motion-design/director/choreography.md",
+          "sha256": "c81257b56160b9b2f3d99f78d4b8172b425c22d9ca73be06d3ffaa7305a34deb",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/director/choreography.md"
+        },
+        {
+          "bytes": 3066,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/director/context-adaptation.md",
+          "path": "skills/motion-design/director/context-adaptation.md",
+          "sha256": "550e96a1c8c369513304ee74c0e89b63168bc7287b83e9ed5685bb65609986b3",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/director/context-adaptation.md"
+        },
+        {
+          "bytes": 1864,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/director/core-philosophy.md",
+          "path": "skills/motion-design/director/core-philosophy.md",
+          "sha256": "7aaa8a065d9940dad0198cf9cfe74979008495e6daf87f46f9022fff1b6a85e9",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/director/core-philosophy.md"
+        },
+        {
+          "bytes": 2866,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/director/decision-framework.md",
+          "path": "skills/motion-design/director/decision-framework.md",
+          "sha256": "4b6758da6742475c928b4f8be8c662f4b5ed0964468ba7760df8f7635c779358",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/director/decision-framework.md"
+        },
+        {
+          "bytes": 3197,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/director/disney-principles.md",
+          "path": "skills/motion-design/director/disney-principles.md",
+          "sha256": "39024711890c2684a3434659a4d95a52ca8231facea74e87e79503054aaca671",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/director/disney-principles.md"
+        },
+        {
+          "bytes": 2877,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/director/emotion-mapping.md",
+          "path": "skills/motion-design/director/emotion-mapping.md",
+          "sha256": "a279e55a3f52a9f5830d38dc54679c652d9a5c26f0dd360700c16e23766d468b",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/director/emotion-mapping.md"
+        },
+        {
+          "bytes": 2998,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/director/motion-personality.md",
+          "path": "skills/motion-design/director/motion-personality.md",
+          "sha256": "66a3623b6654869482c02157ca791034a614ca6dcb02a8112049e28d292ee18a",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/director/motion-personality.md"
+        },
+        {
+          "bytes": 2407,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/director/narrative-structure.md",
+          "path": "skills/motion-design/director/narrative-structure.md",
+          "sha256": "d49db19db40425dec027c3012d553b50fd74ed79e27ace9dec1226796469061b",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/director/narrative-structure.md"
+        },
+        {
+          "bytes": 2823,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/patterns/ambient-continuous.md",
+          "path": "skills/motion-design/patterns/ambient-continuous.md",
+          "sha256": "f9cfa00d3325dceadcb9ffd77dcb5dcbc51d34121f3b1f162979939006056773",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/patterns/ambient-continuous.md"
+        },
+        {
+          "bytes": 2822,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/patterns/entrance-exit.md",
+          "path": "skills/motion-design/patterns/entrance-exit.md",
+          "sha256": "70b3fc3a8d58ebe58e293e643b78fd13750d9c8ef1c8fc5fe85e52f7378cbd91",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/patterns/entrance-exit.md"
+        },
+        {
+          "bytes": 2362,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/patterns/multi-element.md",
+          "path": "skills/motion-design/patterns/multi-element.md",
+          "sha256": "46c8da91843c593deb763a4a7fa32849bdaeb7a7ecd4d559e3b21bcc976f2c46",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/patterns/multi-element.md"
+        },
+        {
+          "bytes": 3062,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/patterns/state-feedback.md",
+          "path": "skills/motion-design/patterns/state-feedback.md",
+          "sha256": "dac86388c2d8fcdfc2f194b4f8877caedcdc010df9ce29d27dfc99d08cf8c60e",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/patterns/state-feedback.md"
+        },
+        {
+          "bytes": 4911,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/reference/export-and-render.md",
+          "path": "skills/motion-design/reference/export-and-render.md",
+          "sha256": "355468ea4aef4679b18d98c379db5806c07036165e0f63eae978607e89c4ab1b",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/reference/export-and-render.md"
+        },
+        {
+          "bytes": 2922,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/reference/property-selection.md",
+          "path": "skills/motion-design/reference/property-selection.md",
+          "sha256": "053d830795fc824fed27618fbd18084207af6aeed55b73c0a6e1d5665de894ae",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/reference/property-selection.md"
+        },
+        {
+          "bytes": 2080,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/reference/quality-checklist.md",
+          "path": "skills/motion-design/reference/quality-checklist.md",
+          "sha256": "c11bf193b700d9c9ebc5d871f1d5f193bccc441c4eccc0509b53a40d6e8dc558",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/reference/quality-checklist.md"
+        },
+        {
+          "bytes": 2900,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/reference/timing-easing-tables.md",
+          "path": "skills/motion-design/reference/timing-easing-tables.md",
+          "sha256": "e478f3b99c4cac3f96eca008e20f8808d4cfae165f5799f260092baf9b6ebcff",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/reference/timing-easing-tables.md"
+        },
+        {
+          "bytes": 2709,
+          "local": "LottieFiles--motion-design-skill/skills/motion-design/reference/troubleshooting.md",
+          "path": "skills/motion-design/reference/troubleshooting.md",
+          "sha256": "69e5aaeee108231d51187143ae3fce4db7a42936f10682908ca9462a008a047a",
+          "url": "https://raw.githubusercontent.com/LottieFiles/motion-design-skill/d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb/skills/motion-design/reference/troubleshooting.md"
+        }
+      ],
+      "repo": "LottieFiles/motion-design-skill",
+      "revision": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb"
+    },
+    {
+      "files": [
+        {
+          "bytes": 19239,
+          "local": "vercel-labs--web-interface-guidelines/README.md",
+          "path": "README.md",
+          "sha256": "eda7dfa9998215267c7f920475d1773ea4129cb08ed088276ca598dd45d20aa5",
+          "url": "https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/434b7f91364665f2f733b310ec54809bf8f37937/README.md"
+        },
+        {
+          "bytes": 1068,
+          "local": "vercel-labs--web-interface-guidelines/LICENSE",
+          "path": "LICENSE",
+          "sha256": "6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2",
+          "url": "https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/434b7f91364665f2f733b310ec54809bf8f37937/LICENSE"
+        },
+        {
+          "bytes": 8055,
+          "local": "vercel-labs--web-interface-guidelines/command.md",
+          "path": "command.md",
+          "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+          "url": "https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/434b7f91364665f2f733b310ec54809bf8f37937/command.md"
+        }
+      ],
+      "repo": "vercel-labs/web-interface-guidelines",
+      "revision": "434b7f91364665f2f733b310ec54809bf8f37937"
+    },
+    {
+      "files": [
+        {
+          "bytes": 7228,
+          "local": "motiondivision--motion/README.md",
+          "path": "README.md",
+          "sha256": "5b707041e48afae2fa9c122fbf527e6b01c18f864c529cb220bf550248aa041e",
+          "url": "https://raw.githubusercontent.com/motiondivision/motion/95c12c662dafdc03a923567d930a132b33e585f4/README.md"
+        },
+        {
+          "bytes": 1100,
+          "local": "motiondivision--motion/LICENSE.md",
+          "path": "LICENSE.md",
+          "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1",
+          "url": "https://raw.githubusercontent.com/motiondivision/motion/95c12c662dafdc03a923567d930a132b33e585f4/LICENSE.md"
+        }
+      ],
+      "repo": "motiondivision/motion",
+      "revision": "95c12c662dafdc03a923567d930a132b33e585f4"
+    },
+    {
+      "files": [
+        {
+          "bytes": 5302,
+          "local": "CloudAI-X--threejs-skills/README.md",
+          "path": "README.md",
+          "sha256": "e068ef3b64df1fbfd82e4f078f868abc3a3d011520e86e40c5eda3707086d6ad",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/README.md"
+        },
+        {
+          "bytes": 1066,
+          "local": "CloudAI-X--threejs-skills/LICENSE",
+          "path": "LICENSE",
+          "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/LICENSE"
+        },
+        {
+          "bytes": 21367,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-animation/SKILL.md",
+          "path": "skills/threejs-animation/SKILL.md",
+          "sha256": "0ab1b79cb977a1b5b03b247f9ef677acc76c3ee80d42904afb1b66838a19c481",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-animation/SKILL.md"
+        },
+        {
+          "bytes": 18013,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-asset-pipeline/SKILL.md",
+          "path": "skills/threejs-asset-pipeline/SKILL.md",
+          "sha256": "25ca0a26ce01a1151c6757757569ef7bea56bc1af77b216c386c136060e5952d",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-asset-pipeline/SKILL.md"
+        },
+        {
+          "bytes": 23598,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-fundamentals/SKILL.md",
+          "path": "skills/threejs-fundamentals/SKILL.md",
+          "sha256": "cb6a0db8f05bb7d8196cad0ca6ae245e2baec53da4675e1b94be4fa735ed8a09",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-fundamentals/SKILL.md"
+        },
+        {
+          "bytes": 25372,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-geometry/SKILL.md",
+          "path": "skills/threejs-geometry/SKILL.md",
+          "sha256": "c29c1568cb56e902999b6a50316cd5079c53ee620138148897d269e9716e8da7",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-geometry/SKILL.md"
+        },
+        {
+          "bytes": 22313,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-interaction/SKILL.md",
+          "path": "skills/threejs-interaction/SKILL.md",
+          "sha256": "46f60f3235aa11f2b89320cc2fb5b0adc167f3e8f0c717ba60ad1b006b41621f",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-interaction/SKILL.md"
+        },
+        {
+          "bytes": 23467,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-lighting/SKILL.md",
+          "path": "skills/threejs-lighting/SKILL.md",
+          "sha256": "f12faf79625a7f42952124a5456d338e8399a65e16326c1a6a3239aa8e5ce489",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-lighting/SKILL.md"
+        },
+        {
+          "bytes": 22165,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-loaders/SKILL.md",
+          "path": "skills/threejs-loaders/SKILL.md",
+          "sha256": "ddf6ed2d7dfc809ce722482541fe88af7d349cd8066a4617fabaea865a2a831d",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-loaders/SKILL.md"
+        },
+        {
+          "bytes": 26722,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-materials/SKILL.md",
+          "path": "skills/threejs-materials/SKILL.md",
+          "sha256": "7d17cefac80196f3dd5068e2042e66244073925d24a55b7ca77534d594c5bc81",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-materials/SKILL.md"
+        },
+        {
+          "bytes": 25315,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-performance/SKILL.md",
+          "path": "skills/threejs-performance/SKILL.md",
+          "sha256": "dacbf6a43ed280bdfcda2ce9fcf7a3f0ae54c25ed264e62f6e9a0117d6534285",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-performance/SKILL.md"
+        },
+        {
+          "bytes": 27097,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-postprocessing/SKILL.md",
+          "path": "skills/threejs-postprocessing/SKILL.md",
+          "sha256": "0063f5f544215748ed666d878f1d69112094e662792228445a3ab9a56d209fb1",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing/SKILL.md"
+        },
+        {
+          "bytes": 30002,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-react-three-fiber/SKILL.md",
+          "path": "skills/threejs-react-three-fiber/SKILL.md",
+          "sha256": "07c0f09516dce50c91c3d23c5baca83c35d161e1abe3d8460782aba56e9476fa",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-react-three-fiber/SKILL.md"
+        },
+        {
+          "bytes": 26503,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-shaders/SKILL.md",
+          "path": "skills/threejs-shaders/SKILL.md",
+          "sha256": "8dc55ed6cc348abaad60851ae9f3f5ebcc6e3027dd7f7a55acc1832c73f11bca",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders/SKILL.md"
+        },
+        {
+          "bytes": 22589,
+          "local": "CloudAI-X--threejs-skills/skills/threejs-textures/SKILL.md",
+          "path": "skills/threejs-textures/SKILL.md",
+          "sha256": "43b4fde95cf9fe42b05f38fe6a6c6d5f36eb062cb15b3fd21a0eed376a5d1d9b",
+          "url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/0e181866f095b5f06d005133876e926515390d95/skills/threejs-textures/SKILL.md"
+        }
+      ],
+      "repo": "CloudAI-X/threejs-skills",
+      "revision": "0e181866f095b5f06d005133876e926515390d95"
+    }
+  ]
+}

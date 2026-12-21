@@ -36,14 +36,14 @@ class UpstreamsTests(unittest.TestCase):
         u.activate(self.store, result['snapshot'])
         return result['snapshot']
 
-    def test_exact_six_sources(self):
-        self.assertEqual(set(u.SOURCES), {'DavidHDev/react-bits', 'greensock/gsap', 'darkroomengineering/lenis', 'pbakaus/impeccable', 'leonxlnx/taste-skill', 'emilkowalski/skills'})
+    def test_exact_ten_sources(self):
+        self.assertEqual(set(u.SOURCES), {'DavidHDev/react-bits', 'greensock/gsap', 'darkroomengineering/lenis', 'pbakaus/impeccable', 'leonxlnx/taste-skill', 'emilkowalski/skills', 'LottieFiles/motion-design-skill', 'vercel-labs/web-interface-guidelines', 'motiondivision/motion', 'CloudAI-X/threejs-skills'})
 
     def test_stage_is_not_activation(self):
         s = self.stage()
         self.assertFalse((self.store / 'active.json').exists())
         data = u.validate(self.store, s['snapshot'])
-        self.assertEqual(len(data['sources']), 6)
+        self.assertEqual(len(data['sources']), 10)
         for r in data['sources']:
             self.assertRegex(r['revision'], r'^[a-f0-9]{40}$')
             for f in r['files']:
@@ -63,7 +63,7 @@ class UpstreamsTests(unittest.TestCase):
         with patch.object(u, 'fetch', side_effect=self.fetch):
             r = u.check(self.store)
         self.assertEqual(r['status'], 'current')
-        self.assertEqual(len(r['sources']), 6)
+        self.assertEqual(len(r['sources']), 10)
         with patch.object(u, 'fetch', return_value=json.dumps([{'sha': 'b'*40}]).encode()):
             r = u.check(self.store)
         self.assertEqual(r['status'], 'changed')
@@ -75,7 +75,7 @@ class UpstreamsTests(unittest.TestCase):
             with self.subTest(error=str(error)), patch.object(u, 'fetch', side_effect=error):
                 r = u.check(self.store)
                 self.assertEqual(r['status'], 'failed')
-                self.assertEqual(len(r['sources']), 6)
+                self.assertEqual(len(r['sources']), 10)
                 self.assertTrue(all(s['status'] == 'failed' for s in r['sources']))
 
     def test_check_does_not_change_store(self):

@@ -36,7 +36,7 @@ class DistributionTests(unittest.TestCase):
         compat = json.loads((PLUGIN / '.codex-plugin/plugin.json').read_text())
         market = json.loads((ROOT / '.agents/plugins/marketplace.json').read_text())
         self.assertEqual(manifest['$schema'], 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json')
-        self.assertEqual((manifest['name'], manifest['version']), ('website-studio', '1.0.0'))
+        self.assertEqual((manifest['name'], manifest['version']), ('website-studio', '1.2.0'))
         self.assertEqual((compat['name'], compat['version']), (manifest['name'], manifest['version']))
         self.assertEqual(compat['skills'], './skills/')
         self.assertEqual(market['name'], 'pattrndata-private')
@@ -51,8 +51,8 @@ class DistributionTests(unittest.TestCase):
         state = u.pointer(u.DEFAULT_STORE)
         manifest = u.validate(u.DEFAULT_STORE, state['active'])
         self.assertIsNone(state['previous'])
-        self.assertEqual(len(manifest['sources']), 6)
-        self.assertEqual(sum(len(s['files']) for s in manifest['sources']), 16)
+        self.assertEqual(len(manifest['sources']), 10)
+        self.assertEqual(sum(len(s['files']) for s in manifest['sources']), 60)
         self.assertEqual(len(list((u.DEFAULT_STORE / 'snapshots').iterdir())), 1)
         self.assertTrue((PLUGIN / 'THIRD_PARTY_NOTICES.md').is_file())
         for source in manifest['sources']:
@@ -67,7 +67,7 @@ class DistributionTests(unittest.TestCase):
             env = dict(os.environ, PYTHONDONTWRITEBYTECODE='1')
             result = subprocess.run([sys.executable, str(location / 'scripts/website_upstreams.py'), 'inspect'], cwd=tmp, env=env, text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stderr + result.stdout)
-            self.assertEqual(len(json.loads(result.stdout)['manifest']['sources']), 6)
+            self.assertEqual(len(json.loads(result.stdout)['manifest']['sources']), 10)
             self.assertEqual(tree_bytes(location), before)
 
     def test_bundled_mutations_refused_before_provider_or_file_writes(self):
