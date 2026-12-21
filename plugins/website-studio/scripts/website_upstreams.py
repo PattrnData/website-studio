@@ -13,7 +13,7 @@ import tempfile
 from urllib.parse import urlsplit
 import urllib.request
 
-VERSION = '1.1.0'
+VERSION = '1.2.0'
 MAX_BYTES = 1_048_576
 DEFAULT_STORE = Path(__file__).resolve().parents[1] / 'upstream'
 SOURCES = {
@@ -25,7 +25,57 @@ SOURCES = {
 }
 LEGACY_REPOS = frozenset(SOURCES)
 SOURCES['emilkowalski/skills'] = ['README.md', 'LICENSE', 'skills/apple-design/SKILL.md']
-SCHEMA_REPOS = {1: LEGACY_REPOS, 2: frozenset(SOURCES)}
+# Freeze each schema's file contract before extending the live registry.
+# A repo-only schema map would break old Taste snapshots when its file set grows.
+SCHEMA_SOURCES = {
+    1: {repo: list(SOURCES[repo]) for repo in LEGACY_REPOS},
+    2: {repo: list(paths) for repo, paths in SOURCES.items()},
+}
+SOURCES['leonxlnx/taste-skill'] = SOURCES['leonxlnx/taste-skill'] + [
+    'skills/taste-skill/subskills/image-direction/SKILL.md',
+    'skills/taste-skill/subskills/brand-mark/SKILL.md',
+    'skills/taste-skill/subskills/type/SKILL.md',
+    'skills/taste-skill/references/type-elements.md',
+]
+SOURCES.update({'LottieFiles/motion-design-skill': ['README.md',
+                                     'LICENSE',
+                                     'skills/motion-design/SKILL.md',
+                                     'skills/motion-design/director/choreography.md',
+                                     'skills/motion-design/director/context-adaptation.md',
+                                     'skills/motion-design/director/core-philosophy.md',
+                                     'skills/motion-design/director/decision-framework.md',
+                                     'skills/motion-design/director/disney-principles.md',
+                                     'skills/motion-design/director/emotion-mapping.md',
+                                     'skills/motion-design/director/motion-personality.md',
+                                     'skills/motion-design/director/narrative-structure.md',
+                                     'skills/motion-design/patterns/ambient-continuous.md',
+                                     'skills/motion-design/patterns/entrance-exit.md',
+                                     'skills/motion-design/patterns/multi-element.md',
+                                     'skills/motion-design/patterns/state-feedback.md',
+                                     'skills/motion-design/reference/export-and-render.md',
+                                     'skills/motion-design/reference/property-selection.md',
+                                     'skills/motion-design/reference/quality-checklist.md',
+                                     'skills/motion-design/reference/timing-easing-tables.md',
+                                     'skills/motion-design/reference/troubleshooting.md'],
+ 'vercel-labs/web-interface-guidelines': ['README.md', 'LICENSE', 'command.md'],
+ 'motiondivision/motion': ['README.md', 'LICENSE.md'],
+ 'CloudAI-X/threejs-skills': ['README.md',
+                              'LICENSE',
+                              'skills/threejs-animation/SKILL.md',
+                              'skills/threejs-asset-pipeline/SKILL.md',
+                              'skills/threejs-fundamentals/SKILL.md',
+                              'skills/threejs-geometry/SKILL.md',
+                              'skills/threejs-interaction/SKILL.md',
+                              'skills/threejs-lighting/SKILL.md',
+                              'skills/threejs-loaders/SKILL.md',
+                              'skills/threejs-materials/SKILL.md',
+                              'skills/threejs-performance/SKILL.md',
+                              'skills/threejs-postprocessing/SKILL.md',
+                              'skills/threejs-react-three-fiber/SKILL.md',
+                              'skills/threejs-shaders/SKILL.md',
+                              'skills/threejs-textures/SKILL.md']})
+SCHEMA_SOURCES[3] = {repo: list(paths) for repo, paths in SOURCES.items()}
+SCHEMA_REPOS = {schema: frozenset(files) for schema, files in SCHEMA_SOURCES.items()}
 
 
 def encode(data):
@@ -131,7 +181,8 @@ def validate(store, snapshot):
         files = item.get('files')
         if not isinstance(files, list) or not all(isinstance(f, dict) and isinstance(f.get('path'), str) for f in files):
             raise ValueError('invalid source file list')
-        if len(files) != len(SOURCES[repo]) or {f['path'] for f in files} != set(SOURCES[repo]):
+        expected_files = SCHEMA_SOURCES[data['schema']][repo]
+        if len(files) != len(expected_files) or {f['path'] for f in files} != set(expected_files):
             raise ValueError('missing, duplicate or unexpected source file')
         for f in files:
             expected = repo.replace('/', '--') + '/' + f['path']
@@ -166,7 +217,7 @@ def stage(store):
         snapshots.mkdir(exist_ok=True)
         tmp = Path(tempfile.mkdtemp(prefix='.stage-', dir=snapshots))
         try:
-            manifest = {'schema': 2, 'sources': []}
+            manifest = {'schema': 3, 'sources': []}
             for repo, paths in SOURCES.items():
                 revision = head(repo)
                 item = {'repo': repo, 'revision': revision, 'files': []}

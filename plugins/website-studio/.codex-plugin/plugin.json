@@ -1,7 +1,9 @@
 {
   "name": "website-studio",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Create, analyse, refine and redesign websites with selective pinned design references and evidence-led verification.",
-  "author": {"name": "Pattrn Data"},
+  "author": {
+    "name": "Pattrn Data"
+  },
   "skills": "./skills/"
 }

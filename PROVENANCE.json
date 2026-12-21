@@ -1,47 +1,86 @@
 {
-  "package": "website-studio",
-  "version": "1.0.0",
-  "publisher": "PattrnData",
-  "source_coordinator_version": "1.1.0",
-  "upstream_snapshot": "95988e84f5bca38c72e683e5173aabc52ac1df3723c5c6e7bce101d3c5abf71b",
-  "source_count": 6,
-  "source_file_count": 16,
-  "source_inputs": [
+  "schema": 2,
+  "kind": "portable-private-plugin",
+  "plugin_version": "1.2.0",
+  "canonical_base_commit": "36bd90feb894f76ac8869aecb5df4a65403c8dc4",
+  "upstream_snapshot": "6523b61a3f18d03d825ecce0a55e5febade242a55d030bce64df20a39ca9669c",
+  "upstream_manifest_sha256": "6523b61a3f18d03d825ecce0a55e5febade242a55d030bce64df20a39ca9669c",
+  "source_repository_count": 10,
+  "retained_reference_files": 60,
+  "sources": [
     {
-      "path": "scripts/website_upstreams.py",
-      "sha256": "ab26d9f8343f109d1fb44e63e776880f06be04167d76a1b47d11ba8f4c8d16bb"
+      "repo": "DavidHDev/react-bits",
+      "revision": "e12c22192ac7b4b452c5e2feb9b586d74765d696",
+      "files": 2,
+      "terms": "MIT + Commons Clause; documentation/licence only; no component pack"
     },
     {
-      "path": "skill/website-studio/SKILL.md",
-      "sha256": "9f28a6989074d28b99b549e18951c44238e982de842a68d2847250cb8e90e890"
+      "repo": "greensock/gsap",
+      "revision": "13e2b790546426a1a2e0e9b409f3f8dc6d6611f2",
+      "files": 2,
+      "terms": "Separate GSAP terms linked in original README/package metadata; no runtime redistribution"
     },
     {
-      "path": "skill/website-studio/references/integrations.md",
-      "sha256": "305da9960379f95d98f65dac58d4cc828449d6aae960f5a9312e3bde2dbbebe8"
+      "repo": "darkroomengineering/lenis",
+      "revision": "e01eefb1f55cd08bc051521d74f5f8182b71ee9d",
+      "files": 3,
+      "terms": "MIT"
     },
     {
-      "path": "skill/website-studio/references/maintenance.md",
-      "sha256": "a7f78570eefa94c5a1126aa33a452b541293f3be2b50f83e0f9b78bc2b638c76"
+      "repo": "pbakaus/impeccable",
+      "revision": "02523aec3e4c4580102d996d1b6a71fbe062e03f",
+      "files": 3,
+      "terms": "Apache-2.0"
     },
     {
-      "path": "skill/website-studio/references/workflows.md",
-      "sha256": "22277f138129105b4c9769f670e9ccd42caa7f900dea43794d8945ba92d98bc8"
+      "repo": "leonxlnx/taste-skill",
+      "revision": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "files": 7,
+      "terms": "MIT; selected image/brand/type subset, not a complete installation"
     },
     {
-      "path": "tests/test_apple_design.py",
-      "sha256": "f65ab85c75c88fd4ef58e62b00eec16f4ff771d7ca93c70dd25263dd3a4f55fa"
+      "repo": "emilkowalski/skills",
+      "revision": "a81dbca07f2217b7103e510c0f13f8d5b017afc9",
+      "files": 3,
+      "terms": "MIT; independent author, not official Apple guidance"
     },
     {
-      "path": "tests/test_upstreams.py",
-      "sha256": "2eecc7149f37aea9906e69c21b34a4bef3cb7944ce011ee16c2e41a8f2749f89"
+      "repo": "LottieFiles/motion-design-skill",
+      "revision": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "files": 20,
+      "terms": "MIT; retained Markdown references, no Creator service/runtime"
+    },
+    {
+      "repo": "vercel-labs/web-interface-guidelines",
+      "revision": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "files": 3,
+      "terms": "MIT"
+    },
+    {
+      "repo": "motiondivision/motion",
+      "revision": "95c12c662dafdc03a923567d930a132b33e585f4",
+      "files": 2,
+      "terms": "MIT; runtime README/licence only; no AI-kit bootstrap redistribution or connected service"
+    },
+    {
+      "repo": "CloudAI-X/threejs-skills",
+      "revision": "0e181866f095b5f06d005133876e926515390d95",
+      "files": 15,
+      "terms": "MIT; 13 topic documents, no runtime/model assets"
     }
   ],
   "adaptations": [
-    "platform-neutral coordinator/integration/maintenance references",
-    "workflow reference retained byte-identical at export",
-    "helper reused with installed-store mutation rejection after inert argument handling",
-    "updater tests retain behavior; helper and coordinator paths relocated; distribution checks added",
-    "one active snapshot, previous null; no historical/project/profile/scheduler copy"
+    "Single portable coordinator; source material stays outside discoverable skills",
+    "On-demand Lottie/Taste/Vercel modules and opt-in Motion/Three.js",
+    "Default bundled store is read-only through the CLI; legacy schemas1/2 validate",
+    "No host paths, profiles, credentials, project evidence, schedules, runtime libraries or service connections"
   ],
-  "scope": "Private skills-only export, not existing host installation. No MCP server, hooks, automatic updater or bundled runtime libraries."
+  "coordinator_files": {
+    "skills/website-studio/SKILL.md": "8493f6ee2d3b49089b2bdf6da06e04dc27c4d19071c9823a9f2d18870eb94c41",
+    "skills/website-studio/references/design-additions.md": "0fe59edb130d5bb6cc12a2e431e78cbcbb31cf5b0b6eb1b404e0bf758dcc748a",
+    "skills/website-studio/references/integrations.md": "8e95ed6246cf7ea4cee95b26ebdefb35c6be175efcbf138c17af20e02791b7da",
+    "skills/website-studio/references/maintenance.md": "e4850c4eccb91494f385b50a77b0e40683d853e82e74705a435c7288276acbec",
+    "skills/website-studio/references/workflows.md": "22277f138129105b4c9769f670e9ccd42caa7f900dea43794d8945ba92d98bc8",
+    "scripts/website_upstreams.py": "5b70ca16552dc97644cab7ec8638fcf4c61a6379ebac7b0792c7886b11128ec8"
+  }
 }

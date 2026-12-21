@@ -27,7 +27,14 @@ class AppleDesignTests(unittest.TestCase):
 
     def stage(self):
         with patch.object(u, 'fetch', side_effect=self.fetch):
-            return u.stage(self.store)['snapshot']
+            sid = u.stage(self.store)['snapshot']
+        data = u.validate(self.store, sid)
+        data['schema'] = 2
+        data['sources'] = [s for s in data['sources'] if s['repo'] in u.SCHEMA_REPOS[2]]
+        for source in data['sources']:
+            paths = u.SCHEMA_SOURCES[2][source['repo']]
+            source['files'] = [f for f in source['files'] if f['path'] in paths]
+        return self.rewrite(sid, data)
 
     def rewrite(self, snapshot, data):
         old = self.store/'snapshots'/snapshot
@@ -92,7 +99,7 @@ class AppleDesignTests(unittest.TestCase):
             u.validate(self.store, sid)
 
     def test_unsupported_and_noninteger_schemas_fail_structurally(self):
-        for schema in [0, 3, True, '2', None, [], {}]:
+        for schema in [0, 4, True, '2', None, [], {}]:
             with self.subTest(schema=schema):
                 sid = self.stage()
                 data = u.validate(self.store, sid)
@@ -118,7 +125,7 @@ class AppleDesignTests(unittest.TestCase):
         apple = next(s for s in result['sources'] if s['repo'] == APPLE)
         self.assertEqual(apple['status'], 'changed')
         self.assertIsNone(apple['pinned'])
-        self.assertEqual(len(result['sources']), 6)
+        self.assertEqual(len(result['sources']), 10)
         self.assertEqual(before, {str(p): p.read_bytes() for p in self.store.rglob('*') if p.is_file()})
 
     def test_apple_failure_is_failed_and_other_sources_still_checked(self):
@@ -132,7 +139,7 @@ class AppleDesignTests(unittest.TestCase):
         with patch.object(u, 'fetch', side_effect=unavailable):
             result = u.check(self.store)
         self.assertEqual(result['status'], 'failed')
-        self.assertEqual(len(result['sources']), 6)
+        self.assertEqual(len(result['sources']), 10)
         self.assertEqual([s['repo'] for s in result['sources'] if s['status'] == 'failed'], [APPLE])
 
     def test_coordinator_apple_module_is_conditional_and_source_linked(self):
